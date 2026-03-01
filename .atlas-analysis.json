@@ -1,0 +1,160 @@
+{
+  "projectType": "saas",
+  "projectName": "Lootlog",
+  "projectDescription": "Full-stack microservices platform for Margonem MMORPG clan management, loot tracking, and battle logging",
+  "theme": "maple",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#C4B5FD",
+  "darkColor": "#6D28D9",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/clan-management",
+              "features/loot-tracking",
+              "features/battle-logging",
+              "features/discord-integration",
+              "features/game-client",
+              "features/real-time-updates"
+            ]
+          },
+          {
+            "group": "User Guides",
+            "pages": [
+              "guides/installation",
+              "guides/environment-setup",
+              "guides/database-setup",
+              "guides/discord-bot-setup",
+              "guides/deploying"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/monorepo-structure",
+              "development/running-locally",
+              "development/working-with-services",
+              "development/database-migrations",
+              "development/testing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Services",
+        "groups": [
+          {
+            "group": "Backend Services",
+            "pages": [
+              "services/api",
+              "services/auth",
+              "services/battlelog",
+              "services/gateway",
+              "services/discord-bot",
+              "services/search"
+            ]
+          },
+          {
+            "group": "Frontend Applications",
+            "pages": [
+              "services/web-dashboard",
+              "services/game-client",
+              "services/landing-page"
+            ]
+          },
+          {
+            "group": "Shared Packages",
+            "pages": [
+              "packages/ui-components",
+              "packages/types",
+              "packages/api-helpers",
+              "packages/cli-tool"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/guilds",
+              "api/members",
+              "api/loots",
+              "api/timers",
+              "api/roles",
+              "api/battles"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Community",
+        "groups": [
+          {
+            "group": "Contributing",
+            "pages": [
+              "contributing/getting-started",
+              "contributing/code-guidelines",
+              "contributing/pull-requests"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/changelog",
+              "resources/roadmap",
+              "resources/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-clan support with role-based permissions",
+    "Comprehensive loot tracking with item database integration",
+    "Battle statistics and warrior performance analytics",
+    "Discord bot with server synchronization and slash commands",
+    "React-based in-game overlay companion",
+    "Real-time WebSocket updates for timers and notifications",
+    "Full-text search powered by Meilisearch",
+    "Turborepo monorepo with hot reload development",
+    "Docker Compose one-command infrastructure setup",
+    "CLI tool for automated environment configuration"
+  ],
+  "publicApiSurface": [
+    "GET /guilds - List guilds",
+    "POST /guilds - Create guild",
+    "GET /guilds/:id/members - List guild members",
+    "POST /guilds/:id/loots - Create loot entry",
+    "GET /guilds/:id/loots - List loots with filtering",
+    "POST /guilds/:id/timers - Create boss timer",
+    "GET /guilds/:id/timers - List active timers",
+    "GET /guilds/:id/roles - List guild roles",
+    "POST /auth/login/discord - Discord OAuth login",
+    "GET /battles - List battles",
+    "GET /battles/:id/warriors - Get battle warrior stats",
+    "WebSocket /gateway - Real-time event streaming"
+  ]
+}
